@@ -32,7 +32,7 @@ A backend developer drifting toward AI, and a stray-dog club volunteer 🐕
 
 | Project | What it shows |
 |---|---|
-| 🌟Testing Now🌟 [New website of service-learning center @ NCU](https://service-learning.ncu.edu.tw/new-website/) | Golang, sqlc, MySQL, Docker |
+| 🌟Testing Now🌟 [NCU Center for Service Learning](https://service-learning.ncu.edu.tw/new-website/) | Bilingual site + admin back office, WCGA 2.1 AA, running in production on campus servers(GO, sqlc, MySQL, Docker |
 | [Smart Home Power Management](https://github.com/ruryu/Smart-Home-Power-Management-System) | NestJS layered backend, rule engine with unit + e2e tests, Swagger, Docker |
 | [NCU Accessibility Map](https://github.com/ruryu/Web_Project) | Flask + SQLite + Leaflet map of accessible facilities on campus |
 | [Street Program](https://github.com/ruryu/street_program) | Street View crawler → SegFormer → VLM structured analysis pipeline |
